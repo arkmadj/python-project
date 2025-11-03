@@ -4,7 +4,7 @@ Simple Hello World CMD Application
 """
 
 def main():
-    """Main function to print Hello World"""
+    """Main function to print Hello World and Planets"""
     print("Hello, World!")
     print("Welcome to this simple CMD application!")
 
